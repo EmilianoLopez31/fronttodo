@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "ConectaSalud",
+    "slug": "conectasalud",
+    "version": "1.0.0",
+    "sdkVersion": "54.0.0",
+    "platforms": ["ios", "android", "web"],
+    "entryPoint": "./App.tsx",
+    "assetBundlePatterns": ["**/*"]
+  }
+}
